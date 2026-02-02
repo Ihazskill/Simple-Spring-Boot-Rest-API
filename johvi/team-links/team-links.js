@@ -20,6 +20,7 @@ function createLinks(list) {
         a.href = team.url;
         a.textContent = team.name;
         a.style.color = team.secondary;
+        a.style.fontWeight = 700;
 
         const span = document.createElement('span');
         span.textContent = '[copy]';
